@@ -28,3 +28,6 @@ cc = "1.1"
 
 [dev-dependencies]
 tree-sitter = "0.25"
+
+[patch.crates-io]
+tree-sitter-language = { git = "https://github.com/dalvescb/tree-sitter", branch = "aix-patch" } 
